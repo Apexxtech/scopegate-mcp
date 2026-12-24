@@ -1,0 +1,29 @@
+{
+  "name": "@apexxtech/scopegate-mcp",
+  "version": "0.1.0",
+  "description": "Reference MCP server demonstrating OAuth 2.1 delegated agent identity, Least Agency human-approval elicitation, StepGuard Lite idempotent task checkpoints, and SHA-256 hash-chained provenance logs.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "ALLOW_DEMO_TOKEN_MINT=true PORT=8080 node src/server.ts",
+    "test": "node --test tests/scopegate.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Apexxtech/scopegate-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "oauth",
+    "least-agency",
+    "owasp-agentic",
+    "cloud-run"
+  ]
+}
